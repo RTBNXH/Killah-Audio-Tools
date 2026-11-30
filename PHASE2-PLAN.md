@@ -69,10 +69,12 @@
 - [ ] Power-cut drill: kill power to the anchor node, confirm it comes back without a long resync; record the recovery time.
 - **Exit criterion:** anchor node survives a power-cut drill with a short recovery; monitoring alerts fire and the heartbeat arrives; restore test passes.
 
-## Step 7 — Anchoring to Bitcoin (checkpoints first, merged mining later)
+## Step 7 — Anchoring to Bitcoin (checkpoints + merged mining from day one)
+
+**CORRECTED 2026-11-30: DeWayn decided merged mining from DAY ONE (decisions.md, 2026-11-30 ~08:27 EST), overriding the earlier Phase 2 plan below. AuxPoW is now a genesis feature (Step 2 scope), not a later hard fork.**
 
 - [ ] OP_RETURN checkpoint service: periodic checkpoints of the chain tip/state root into Bitcoin (frequency + payer per `decisions.md`). Verify checkpoints are detectable and that a rewrite after a checkpoint is visible.
-- [ ] Merged mining (AuxPoW) — **separate, later hard fork, only after pool adoption.** Resolve the BIP 9 vs AuxPoW version-bit conflict first (move chain ID to nonce, or require AuxPoW on every block). Port validation from Namecoin Core; add `getauxblock`-style RPC; set an AuxPoW activation height. Pursue pool opt-in as a business task.
+- [ ] Merged mining (AuxPoW) from genesis — **front-loaded per DeWayn's day-one decision.** Resolve the BIP 9 vs AuxPoW version-bit conflict first (move chain ID to nonce, or require AuxPoW on every block). Port validation from Namecoin Core; add `getauxblock`-style RPC; set an AuxPoW activation height of 0/1. Pursue pool opt-in as a business task — launch security depends on pools adopting it.
 - [ ] Cadence model (Fractal-style 1:1:1 merged/permissionless/index) only once merged mining exists.
 - **Exit criterion:** checkpoints verifiable on Bitcoin; AuxPoW design resolved on paper before any AuxPoW code is written.
 

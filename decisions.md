@@ -42,6 +42,6 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
 ## Still open — needs his call
 
 - **Merged mining timing — DECIDED 2026-11-30 ~08:27 EST: DAY ONE.** DeWayn picked "Merged mining from day one" (options widget, his words). Design §4.2 had recommended Phase 2 (riskiest consensus code + pools must opt in + BIP 9 / AuxPoW conflict) — his pick overrides the recommendation; Phase 2 planning must now include AuxPoW from genesis and the pool opt-in work.
-- Q4 (launch security) otherwise open: LWMA vs DigiShield for the difficulty retarget.
+- **Q4 difficulty retarget — ANSWERED 2026-11-30 ~09:33 EST: DigiShield.** DeWayn picked "DigiShield — the battle-tested one" (options widget, his words). Per DESIGN.md §4.1: damps each change (−25%/+50% per block); most battle-tested on a merge-mined SHA-256-adjacent chain (DigiByte 2014, adopted by Dogecoin). Exact window/damping/FTL parameters to be set by adversarial simulation in Phase 2.
 - Q5–Q7 unasked (Ordinals/Runes start, wallet split/rewards, anchor node
   hardware + where his own fork lives).

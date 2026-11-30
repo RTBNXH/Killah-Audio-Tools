@@ -6,6 +6,7 @@ Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.
 
 ## Latest — newest first
 
+- **2026-11-30 — Step 3 done:** ord forked for KAT (10 files), RTBNXH•GENESIS seeded and readable, KILLAH•AUDIO•TOOLS etched (id 127:1), inscription created and byte-identical on read-back. See `build/STEP3-NOTES.md`. Q29 subsidy fix now running.
 - **2026-11-30 — Step 3 (ord fork) resumed** on DeWayn's go-ahead; genesis rune RTBNXH•GENESIS being seeded; first rehearsal transaction mined + sent on private regtest (100 KAT).
 - **2026-11-30 — Wallet decided:** non-custodial, KAT + Bitcoin, web first then iOS/Android. Keys never leave the user's device. Building now in its own repo (see below).
 - **2026-11-30 — Q29 answered:** 21M total supply, premine inside it. Subsidy fix (12.375 KAT starting) queued after Step 3.

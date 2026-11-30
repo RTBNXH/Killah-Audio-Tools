@@ -70,13 +70,12 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
   answered or explicitly deferred. Phase 2 Step 0 gate is met (decisions.md
   complete; version pinning is the remaining Step 0 task; fork comparison
   deferred until DeWayn's own fork is ready).
-- **Q29 premine total — OPEN 2026-11-30 ~13:07 EST (found in Phase 2 Step 2).**
-  The fork as built has MAX_MONEY = 21,210,000 KAT: 21M emission (12.5 KAT/block,
-  halving every 840,000 blocks) PLUS 210,000 premine on top. His words were
-  "21M max supply" (Q3) and premine "210,000 KAT (1% of supply)" — 1% of 21M is
-  210,000, which reads as the premine sitting INSIDE the 21M (emission 20.79M,
-  total 21M). Whether the 21M cap includes the premine was never asked.
-  Options: (A) 21M total, premine inside it — emission 20.79M; (B) 21.21M total
-  — 21M emission + 210,000 premine on top (what the code does now). Needs his
-  call BEFORE LAUNCH — if (A), the subsidy schedule changes; the genesis block
-  itself (210,000 KAT in block 1) does not change either way.
+- **Q29 premine total — ANSWERED 2026-11-30 ~13:14 EST: 21M TOTAL, PREMINE INSIDE IT.**
+  DeWayn picked "21M total, premine inside it" (options widget, his words).
+  Total max supply is 21,000,000 KAT; the 210,000 KAT premine sits inside it
+  (block 1 coinbase, unchanged); mining emission is 20,790,000 KAT.
+  Consequence: the subsidy schedule must be adjusted so emission totals
+  20,790,000 (the halving schedule stays 840,000 blocks; the arithmetic points
+  to a 12.375 KAT starting subsidy — 12.375 × 840,000 × 2 = 20,790,000 — to be
+  confirmed by the fix task). MAX_MONEY becomes 21,000,000 KAT. Fix to be done
+  after Step 3 finishes, so it does not touch the build Step 3 is working with.

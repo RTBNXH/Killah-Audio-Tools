@@ -50,4 +50,12 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
 - **Q23 Tier 2 bond — ANSWERED 2026-11-30 ~09:46 EST: WATCHED BOND, NO SLASHING.** DeWayn picked "Watched bond — spend it, lose eligibility, no slashing" (options widget, his words). Phase A model per DESIGN.md: bond UTXO watched app-level; spending it = loss of eligibility; no slashing. Bond amount still open.
 - **Q26 anchor node hardware — ANSWERED 2026-11-30 ~09:47 EST: BOTH.** DeWayn picked "let's do both" (his words). Mini-PC (8–16 GB RAM, 2 TB NVMe) as primary anchor node + Raspberry Pi 5 (8 GB + 1 TB SSD) as the second seed node — matches the design's redundancy requirement (second seed in a different location/power). Small UPS in front of both.
 - **Q28 his own fork — ANSWERED 2026-11-30 ~09:48 EST: NOT AVAILABLE YET.** DeWayn: "i don't have that part yet" (his words). His own fork is not ready to share. The Step 0 side-by-side comparison is DEFERRED until he has it — Phase 2 proceeds on the A.I.M.-style design alone, and the comparison gets written up when his fork arrives.
-- Still open: Q13, Q14, Q18, Q19, Q20, Q24, Q25, Q27 (technical defaults + checkpoint/epoch/DNS numbers), premine amount/distribution, bond amount.
+- **Technical defaults — ACCEPTED 2026-11-30 ~09:49 EST (DeWayn: "Take the design defaults for those").**
+  - Q13 `enforce_BIP94 = true` from genesis — YES (timewarp defence).
+  - Q14 block weight limit — keep **4,000,000 WU** (Bitcoin's limit; changing it changes max inscription size).
+  - Q18 OP_RETURN relay policy for runestones — keep **Bitcoin's defaults**.
+  - Q20 cadence ratio once merged mining exists — **1:1:1** merged/permissionless/index (Fractal model).
+  - Q25 BIP 158 filter type for inscriptions/Runes — **deferred to Phase 2 testing** per DESIGN.md §7.2 (test whether Rune discovery works from basic filters first; do not decide until tested).
+- Still open: premine amount/distribution, bond amount, Q19 checkpoint
+  frequency + payer, Q24 epoch length + budget cap, Q27 DNS seed domain +
+  second seed location.

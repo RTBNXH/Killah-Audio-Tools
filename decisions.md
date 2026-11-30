@@ -1,0 +1,47 @@
+# RTBNXH Chain — decisions (DeWayn's answers)
+
+Source: `DESIGN.md` §13, distilled in `DECISIONS-SHORTLIST.md`.
+Phase 2 does not start until the big seven are answered (or explicitly deferred).
+
+## The big seven
+
+1. **Name + ticker — ANSWERED 2026-11-29 ~02:31 EST.**
+   Chain name: **Killah•Audio•Tools**. Ticker: **KAT**.
+2. **Genesis line — ANSWERED 2026-11-29 ~02:33 EST.**
+   "29/Nov/2026 — Next Hustle since 1997, one man built his own chain, no permission asked."
+   (DeWayn picked option 2 of 3 drafted by A.I.M.)
+3. **Money shape — ANSWERED 2026-11-29 ~02:37 EST.**
+   - Max supply: **21,000,000 KAT** (Bitcoin's cap).
+   - Structure mirrors Bitcoin: halvings from an initial subsidy.
+   - Subsidy: **12.5 KAT/block starting, halving every 840,000 blocks
+     (~every 4 years, like Bitcoin)** — lands exactly on 21M at 2.5-min
+     blocks. (DeWayn: "I'm going to do 12.5" — picked the 4-year option.)
+   - Premine: **yes** — DeWayn will pre-mine some for himself and distribute
+     over time, like Satoshi did.
+   - Tail emission: no — implied by the hard 21M cap (a tail would break it).
+   - Still open: premine amount + distribution plan.
+
+## Other decisions from the call (2026-11-29 ~02:37–02:42 EST)
+
+- **GitHub home — RTBNXH.** DeWayn is making a NEW GitHub account named
+  **RTBNXH** for the blockchain work. Chain name stays **Killah•Audio•Tools**,
+  ticker **KAT** — RTBNXH is the backbone, the chain lives under it; other
+  projects (Killah Audio Tools etc.) can spin out as their own repos later.
+  GitHub is not connected to Muse yet — once the account exists, connect it
+  (https://agent.meta.ai/connectors/connect/github) and A.I.M. uploads the
+  Phase 1 files. Account creation in progress ~02:42 EST.
+- **Inscriptions — his rules, room to grow.** Static images are fine; NOT
+  static-only — his interactive apps are real inscriptions too. No forced
+  video, no bloated files. He sets the rules on what gets inscribed; if
+  people tag along with their own stuff, that's on them, not the chain's
+  core. Build with room to add on later.
+- **Security — standing:** no leaks, no cracks, no 51% attacks, no holes.
+  (Design §4 layers + testnet attack drills; no honest promise of zero
+  51% attacks — see daily note 2026-11-29.)
+
+## Still open — needs his call
+
+- **Merged mining timing — DECIDED 2026-11-30 ~08:27 EST: DAY ONE.** DeWayn picked "Merged mining from day one" (options widget, his words). Design §4.2 had recommended Phase 2 (riskiest consensus code + pools must opt in + BIP 9 / AuxPoW conflict) — his pick overrides the recommendation; Phase 2 planning must now include AuxPoW from genesis and the pool opt-in work.
+- Q4 (launch security) otherwise open: LWMA vs DigiShield for the difficulty retarget.
+- Q5–Q7 unasked (Ordinals/Runes start, wallet split/rewards, anchor node
+  hardware + where his own fork lives).

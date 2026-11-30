@@ -58,6 +58,6 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
   - Q18 OP_RETURN relay policy for runestones — keep **Bitcoin's defaults**.
   - Q20 cadence ratio once merged mining exists — **1:1:1** merged/permissionless/index (Fractal model).
   - Q25 BIP 158 filter type for inscriptions/Runes — **deferred to Phase 2 testing** per DESIGN.md §7.2 (test whether Rune discovery works from basic filters first; do not decide until tested).
-- **Q19 checkpoint frequency — ANSWERED 2026-11-30 ~09:53 EST: EVERY BITCOIN BLOCK (~10 MINUTES).** DeWayn picked "Every Bitcoin block — about every 10 minutes" (options widget, his words). Checkpoints of chain tip/state root written into Bitcoin every Bitcoin block. Who pays the BTC fees still open.
-- Still open: premine distribution plan, Q19 payer, Q24 epoch length +
+- **Q19 checkpoint frequency — ANSWERED 2026-11-30 ~09:53 EST: EVERY BITCOIN BLOCK (~10 MINUTES).** DeWayn picked "Every Bitcoin block — about every 10 minutes" (options widget, his words). Checkpoints of chain tip/state root written into Bitcoin every Bitcoin block. **Payer — ANSWERED 2026-11-30 ~09:54 EST: THE TREASURY, FROM THE PREMINE POOL** (options widget, his words).
+- Still open: premine distribution plan, Q24 epoch length +
   budget cap, Q27 DNS seed domain + second seed location.

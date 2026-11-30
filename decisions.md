@@ -18,8 +18,10 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
      blocks. (DeWayn: "I'm going to do 12.5" — picked the 4-year option.)
    - Premine: **yes** — DeWayn will pre-mine some for himself and distribute
      over time, like Satoshi did.
+   - Premine amount — ANSWERED 2026-11-30 ~09:50 EST: **210,000 KAT (1% of
+     the 21M supply)** (options widget, his words).
    - Tail emission: no — implied by the hard 21M cap (a tail would break it).
-   - Still open: premine amount + distribution plan.
+   - Still open: premine distribution plan.
 
 ## Other decisions from the call (2026-11-29 ~02:37–02:42 EST)
 
@@ -56,6 +58,6 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
   - Q18 OP_RETURN relay policy for runestones — keep **Bitcoin's defaults**.
   - Q20 cadence ratio once merged mining exists — **1:1:1** merged/permissionless/index (Fractal model).
   - Q25 BIP 158 filter type for inscriptions/Runes — **deferred to Phase 2 testing** per DESIGN.md §7.2 (test whether Rune discovery works from basic filters first; do not decide until tested).
-- Still open: premine amount/distribution, bond amount, Q19 checkpoint
+- Still open: premine distribution plan, bond amount, Q19 checkpoint
   frequency + payer, Q24 epoch length + budget cap, Q27 DNS seed domain +
   second seed location.

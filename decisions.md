@@ -79,3 +79,9 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
   to a 12.375 KAT starting subsidy — 12.375 × 840,000 × 2 = 20,790,000 — to be
   confirmed by the fix task). MAX_MONEY becomes 21,000,000 KAT. Fix to be done
   after Step 3 finishes, so it does not touch the build Step 3 is working with.
+
+## Wallet — UniSat-style, new workstream 2026-11-30
+- **Ask (DeWayn, 2026-11-30 ~13:37 EST):** build a wallet like UniSat (https://unisat.io/download) — iOS + Android + a web-based version where users create an account online. Security standing line (his words): very secure, no cracks, no leaks, no holes, no back doors — this is people's money. Same standard for all three versions. UniSat's own model (read from their download page the same day): 100% non-custodial, open-source and audited, privacy-first.
+- **Custody — DECIDED 2026-11-30 ~13:40 EST: NON-CUSTODIAL.** DeWayn picked "Non-custodial — keys never leave my device" (options widget, his words). Keys are generated and held on the user's own device/browser; no server ever sees private keys or seed phrases. Matches the design's Neutrino light-wallet direction (DESIGN.md §7) and UniSat's model. Custodial accounts (server holds keys) explicitly rejected.
+- **Chains — OPEN.** KAT only, or KAT + Bitcoin? Asked 2026-11-30 ~13:40 EST; his call pending.
+- **Build order (recommendation, not decided):** web wallet first (browser-native, like his other tools), then iOS + Android from the same code.

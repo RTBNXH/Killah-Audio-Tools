@@ -79,6 +79,14 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
   to a 12.375 KAT starting subsidy — 12.375 × 840,000 × 2 = 20,790,000 — to be
   confirmed by the fix task). MAX_MONEY becomes 21,000,000 KAT. Fix to be done
   after Step 3 finishes, so it does not touch the build Step 3 is working with.
+- **Q29 FIX — DONE 2026-11-30 ~14:30 EST (after Step 3 finished).** Arithmetic
+  confirmed: 12.375 × 840,000 × 2 = 20,790,000 emission; + 210,000 premine =
+  21,000,000 total exactly. Code: `src/consensus/amount.h` MAX_MONEY
+  21,210,000 → 21,000,000; `src/validation.cpp` starting subsidy 12.5 →
+  12.375 KAT (`12375 * COIN / 1000` = 1,237,500,000 sats); `src/kernel/chainparams.cpp`
+  money comment updated. Rebuilt clean (BUILD_EXIT:0), verified on private
+  regtest: block-1 coinbase 210,012.375 KAT, blocks 2–4 12.375 KAT each;
+  regtest + mainnet geneses unchanged. Full record: `build/Q29-FIX-NOTES.md`.
 
 ## Wallet — UniSat-style, new workstream 2026-11-30
 - **Ask (DeWayn, 2026-11-30 ~13:37 EST):** build a wallet like UniSat (https://unisat.io/download) — iOS + Android + a web-based version where users create an account online. Security standing line (his words): very secure, no cracks, no leaks, no holes, no back doors — this is people's money. Same standard for all three versions. UniSat's own model (read from their download page the same day): 100% non-custodial, open-source and audited, privacy-first.

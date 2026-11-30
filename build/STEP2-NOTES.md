@@ -376,3 +376,21 @@ zero matches). The KAT genesis hash appears 4 times (once per chain).
   `genesis-testnet4.log`, `genesis-signet.log` (mining logs; filled as stages finish)
 - `build/build-step2.log`, `build/build-step2-configure.log` (build logs)
 - `build/regtest2/` (pre-fix run — bug evidence), `build/regtest3/` (verified run)
+
+---
+
+## Addendum — Q29 subsidy fix (2026-11-30 ~14:30 EST, after Step 3 finished)
+
+The figures in these notes above (12.5 KAT starting subsidy, 21,210,000 KAT
+total) were the pre-Q29 numbers. DeWayn answered Q29 on 2026-11-30:
+**21M total, premine inside it.** The fix is applied and verified — this
+addendum records it; the body above is left as the Step 2 record.
+
+- Starting subsidy: **12.375 KAT** (12.375 × 840,000 × 2 = 20,790,000 emission).
+- Premine: 210,000 KAT in the block-1 coinbase only. Block-1 coinbase is now
+  **210,012.375 KAT**; blocks 2+ pay 12.375 KAT.
+- MAX_MONEY: **21,000,000 KAT**. Halving interval (840,000), genesis blocks,
+  and DigiShield code unchanged.
+- Rebuilt clean (BUILD_EXIT:0) and verified on private regtest
+  (`build/regtest-q29/`, blocks 1–4). Regtest + mainnet geneses unchanged.
+- Full record: `build/Q29-FIX-NOTES.md`. Decision record: `decisions.md` Q29.

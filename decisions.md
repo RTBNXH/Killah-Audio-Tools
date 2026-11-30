@@ -20,8 +20,9 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
      over time, like Satoshi did.
    - Premine amount — ANSWERED 2026-11-30 ~09:50 EST: **210,000 KAT (1% of
      the 21M supply)** (options widget, his words).
+   - Distribution plan — ANSWERED 2026-11-30 ~09:59 EST: **SLOW DRIP —
+     small amounts over years, as DeWayn decides** (options widget, his words).
    - Tail emission: no — implied by the hard 21M cap (a tail would break it).
-   - Still open: premine distribution plan.
 - OPEN GAP (flagged 2026-11-30): checkpoint BTC fees are paid from the
   treasury, but the premine pool holds KAT — the treasury needs a BTC source
   for checkpoint fees (convert KAT, or fund BTC separately). To be resolved
@@ -65,4 +66,7 @@ Phase 2 does not start until the big seven are answered (or explicitly deferred)
 - **Q19 checkpoint frequency — ANSWERED 2026-11-30 ~09:53 EST: EVERY BITCOIN BLOCK (~10 MINUTES).** DeWayn picked "Every Bitcoin block — about every 10 minutes" (options widget, his words). Checkpoints of chain tip/state root written into Bitcoin every Bitcoin block. **Payer — ANSWERED 2026-11-30 ~09:54 EST: THE TREASURY, FROM THE PREMINE POOL** (options widget, his words).
 - **Q24 epoch length — ANSWERED 2026-11-30 ~09:55 EST: MONTHLY.** DeWayn picked "Monthly" (options widget, his words). Contributor rewards settle monthly. **Budget cap — ANSWERED 2026-11-30 ~09:57 EST: 1,000 KAT PER MONTH** (options widget, his words). At that rate the 210,000 KAT premine pool covers ~17.5 years of rewards.
 - **Q27 DNS seed + second seed location — DEFERRED 2026-11-30 ~09:58 EST.** DeWayn: "i don't have one the 8ie8ie site is something else" (his words). No seed domain yet, and 8ie8ieengine.xyz is not the seed — it's the BAW site. DNS seed domain and second seed node location deferred until he has a domain / decides the location.
-- Still open: premine distribution plan.
+- GATE STATUS 2026-11-30 ~09:59 EST: all 28 DESIGN.md §13 questions are now
+  answered or explicitly deferred. Phase 2 Step 0 gate is met (decisions.md
+  complete; version pinning is the remaining Step 0 task; fork comparison
+  deferred until DeWayn's own fork is ready).

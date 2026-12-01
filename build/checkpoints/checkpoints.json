@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "network": "regtest",
+  "checkpoints": [
+    {
+      "kat_height": 120,
+      "kat_hash": "7f17fce12d36c43d21d31c0ef28b2239af0a61fa09d389f15181668c4a7977b8",
+      "btc_txid": "afc13304a19f10f0a813b168711b4753f90e2e3c3ed43a5454b42c30f6a3ec85",
+      "btc_height": 1032,
+      "btc_blockhash": "6b5bad89d5e339c4549ad0e10e5b79fb8f969a0241c2b01e8d1f2488021db9b5",
+      "fee_btc": 1.77e-06,
+      "fee_rate_btc_kvb": 1e-05,
+      "payload_hex": "4b4154434b505401780000007f17fce12d36c43d21d31c0ef28b2239af0a61fa09d389f15181668c4a7977b8",
+      "timestamp_utc": "2026-12-01T18:51:32Z",
+      "btc_source": "regtest miner wallet (mined regtest coins, no value)"
+    },
+    {
+      "kat_height": 121,
+      "kat_hash": "ac32678d82a408dfbbc59be13149f59868674c3c92e722425585062e10b6cca6",
+      "btc_txid": "f34d219025570c2831f048d39f659bb1ed4adc4871f2ed20f4c0ec362a554cea",
+      "btc_height": 1033,
+      "btc_blockhash": "54579699f6c844a51bc0aab5d66db840c603b7998040561638093a69d0a7909f",
+      "fee_btc": 1.77e-06,
+      "fee_rate_btc_kvb": 1e-05,
+      "payload_hex": "4b4154434b50540179000000ac32678d82a408dfbbc59be13149f59868674c3c92e722425585062e10b6cca6",
+      "timestamp_utc": "2026-12-01T18:51:51Z",
+      "btc_source": "regtest miner wallet (mined regtest coins, no value)"
+    }
+  ]
+}

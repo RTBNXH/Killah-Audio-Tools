@@ -2,9 +2,11 @@
 
 Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.I.M. style" version, built so he can compare it against his own fork.
 
-**Status:** Phase 2 in progress — Steps 1–2 done, Step 3 running. Private regtest only; nothing launched, no outward sends.
+**Status:** Phase 2 in progress — Steps 1–5 done, Step 6 (anchor node) needs his machines + a seed domain. Private regtest only; nothing launched, no outward sends.
 
 ## Latest — newest first
+
+- **2026-12-01 — Step 5 done (rewards Phase A):** reward service settled 4 epochs on private 3-node regtest — 4.51388886 KAT paid from the 10,000 KAT pool; farm test passed (10 fake nodes earned 0 KAT); bond rule proven live (spent bond = 0 KAT, no slashing); Tier 1 earned 0 KAT. Economics (weights 40/40/20, caps 25%/40%) are test values — DeWayn's approval needed before Phase B. See `build/STEP5-NOTES.md`.
 
 - **2026-12-01 — Repo catch-up push:** `decisions.md` (Markets section + Master Blueprint check, Nov 30) and the security audit + fork package now on main — `MASTER-BLUEPRINT.md`, `SBOM.md`, `REPRODUCIBLE-BUILD.md`, `build/q29-verify.sh`, `security-audit/` (verification notes + `SECURITY-READINESS.md`, NO-GO stands) and `security-audit/kat-core-fork-package/` (incl. `CORE-DIFF.patch`). See `decisions.md`, `security-audit/SECURITY-READINESS.md`.
 - **2026-11-30 — Q29 fix done:** subsidy now 12.375 KAT starting, 21M total exactly (210,000 premine inside it), genesis hashes unchanged. Verified on regtest: block 1 pays 210,012.375 KAT, blocks 2+ pay 12.375 KAT. See `build/Q29-FIX-NOTES.md`.

@@ -1,0 +1,154 @@
+{
+  "schema": "kat-rewards-state/1",
+  "generated_at_utc": "2026-12-01T18:58:56Z",
+  "chain": "regtest",
+  "chain_note": "Fresh chains after the 2026-12-01 ~11:00 EST AuxPoW reset. The old rewards chain (height 182) is archived history, not current state.",
+  "fresh_chain": {
+    "height": 121,
+    "best_block_prefix": "ac32678d82a408df",
+    "source": "wallet-KAT node RPC 19446, read-only getblockchaininfo"
+  },
+  "rewards_rig": {
+    "running": false,
+    "nodes": {
+      "19473": "down",
+      "19483": "down",
+      "19477": "down"
+    },
+    "note": "Phase A nodes node1/2/3 (RPC 19473/19483/19477) are stopped; their datadirs hold the OLD chain (height 182) and cannot restart under the AuxPoW binary."
+  },
+  "epochs_settled_on_this_chain": 0,
+  "pool_funded_on_this_chain": false,
+  "pool_balance_kat": null,
+  "total_paid_kat_on_this_chain": 0.0,
+  "pool_note": "No rewards pool exists on the fresh chain yet. (The fresh pool node on RPC 19503 is the KAT mining pool, not the rewards pool.) Funding a fresh 10,000 KAT rewards pool is a new setup step, not done here.",
+  "nodes": [
+    {
+      "id": "A",
+      "tier": 2,
+      "ip": "127.0.0.1",
+      "wallet": "contribA",
+      "reputation_on_old_chain": 0.35,
+      "bond_address": "mhScNjtafWdgPLJ6CEH3tRMeTxXh4bHUN6",
+      "bond_tx": "3b9dc0c54a436d5ae5c71bd7cc56cd41a824be2a6e9df357b340e910e97b8721",
+      "bond_vout": 1,
+      "bond_valid_on_this_chain": false,
+      "bond_note": "Old-chain bond UTXO; does not exist on the fresh chain. Re-bond with rebond.py to restore eligibility."
+    },
+    {
+      "id": "B",
+      "tier": 2,
+      "ip": "127.0.0.1",
+      "wallet": "contribB",
+      "reputation_on_old_chain": 0.037500000000000006,
+      "bond_address": "mx7JMkqLBrUpSVRMgXVhcVdCTD5vcJusJo",
+      "bond_tx": "7cf91303d739322cff3a31c65812f8ea352cabad77d3cecbe0058ae507758770",
+      "bond_vout": 0,
+      "bond_valid_on_this_chain": false,
+      "bond_note": "Old-chain bond UTXO; does not exist on the fresh chain. Re-bond with rebond.py to restore eligibility."
+    },
+    {
+      "id": "L1",
+      "tier": 1,
+      "ip": "127.0.0.1",
+      "wallet": "light1",
+      "reputation_on_old_chain": 0.1,
+      "bond_address": null,
+      "bond_tx": null,
+      "bond_vout": null,
+      "bond_valid_on_this_chain": false,
+      "bond_note": "Tier 1 light wallet \u2014 no bond by rule."
+    }
+  ],
+  "archived_old_chain": {
+    "chain": "old regtest chain, height 182 (pre-AuxPoW-reset)",
+    "epochs_settled": 4,
+    "total_paid_kat": 4.51388886,
+    "pool_funded_kat": 10000.0,
+    "pool_balance_at_end_kat": 9995.48608999,
+    "settlements": [
+      {
+        "epoch": 1,
+        "start_height": 122,
+        "end_height": 128,
+        "paid_kat": 1.38888888,
+        "payouts": {
+          "A": 0.69444444,
+          "B": 0.69444444,
+          "L1": 0.0
+        }
+      },
+      {
+        "epoch": 2,
+        "start_height": 141,
+        "end_height": 153,
+        "paid_kat": 1.38888888,
+        "payouts": {
+          "A": 0.69444444,
+          "B": 0.69444444,
+          "L1": 0.0
+        }
+      },
+      {
+        "epoch": 3,
+        "start_height": 156,
+        "end_height": 168,
+        "paid_kat": 0.86805555,
+        "payouts": {
+          "A": 0.86805555,
+          "B": 0.0,
+          "L1": 0.0
+        }
+      },
+      {
+        "epoch": 4,
+        "start_height": 169,
+        "end_height": 181,
+        "paid_kat": 0.86805555,
+        "payouts": {
+          "A": 0.86805555,
+          "B": 0.0,
+          "L1": 0.0
+        }
+      }
+    ],
+    "reconciliation": {
+      "gap_sats": 2115,
+      "explained_sats": 2115,
+      "unexplained_sats": 0,
+      "detail": "1,410 sats payout fees (epochs 1-3: 141 x5; epoch 4: 705) + 705 sats fee on pool-wallet tx 4c6637ba (height 170). See REWARDS-PHASEA-RECONCILIATION-2026-12-01.md."
+    }
+  },
+  "rules": {
+    "bond_kat": 1000.0,
+    "monthly_cap_kat": 1000.0,
+    "epoch": "monthly",
+    "blocks_per_month": 17280,
+    "reward_currency": "KAT",
+    "weights": {
+      "attestation": 0.2,
+      "challenge": 0.4,
+      "served": 0.4
+    },
+    "caps": {
+      "per_ip_share": 0.4,
+      "per_node_share": 0.25
+    },
+    "reputation": {
+      "fail_factor": 0.5,
+      "max": 1.0,
+      "new": 0.1,
+      "step_up": 0.1
+    },
+    "bond_rule": "watched bond, spend it = lose eligibility, no slashing",
+    "tier1": "perks only, 0 KAT",
+    "tier2": "reward-eligible (desktop contributor node)",
+    "phase_b": "NOT approved \u2014 not built"
+  },
+  "rebonding": {
+    "available": true,
+    "flow": "rebond.py (see test_rebond.py 10/10 + live test rebond-B-20261201T185820Z.json)",
+    "bond_kat": 1000.0,
+    "reputation_after_rebond": 0.1
+  }
+}

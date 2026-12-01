@@ -6,6 +6,7 @@ Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.
 
 ## Latest — newest first
 
+- **2026-12-01 — AuxPoW workspace inspection:** AuxPoW proven integrated in the workspace (wiring cited file:line); tests re-run — unit 8/8, functional F1–F9 pass; README 12.5 is superseded history, code says 12.375; premine beneficiary still open, needs DeWayn's decision. See `build/AUXPOW-WORKSPACE-INSPECTION-2026-12-01.md`.
 - **2026-12-01 — AuxPoW merged mining implemented + audited; KAT consensus tests 13/13; checkpoints proven on regtest (2 anchors); rewards state published + 2,115-sat gap reconciled; SLIP-0044 PR #2112 filed for coin type 3001.**
 - **2026-12-01 — Testnet pool decision:** the pool opens to others on the test chain first (test coins, no real money); mainnet stays gated on the outside audit + open blockers. Pool core done (stratum live, 6 blocks found on regtest, 35 shares, 0 rejected) and payouts done (3 cycles confirmed on regtest). Pool repo to be created; work lives in `kat-pool/` for now.
 - **2026-12-01 — KAT Builder Brief added:** guide for the second AI joining the team — inscribe/etch page, market website, indexer front-end, mempool explorer, in that order. See `KAT-BUILDER-BRIEF.md`.

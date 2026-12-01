@@ -6,6 +6,7 @@ Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.
 
 ## Latest — newest first
 
+- **2026-12-01 — Repo catch-up push:** `decisions.md` (Markets section + Master Blueprint check, Nov 30) and the security audit + fork package now on main — `MASTER-BLUEPRINT.md`, `SBOM.md`, `REPRODUCIBLE-BUILD.md`, `build/q29-verify.sh`, `security-audit/` (verification notes + `SECURITY-READINESS.md`, NO-GO stands) and `security-audit/kat-core-fork-package/` (incl. `CORE-DIFF.patch`). See `decisions.md`, `security-audit/SECURITY-READINESS.md`.
 - **2026-11-30 — Q29 fix done:** subsidy now 12.375 KAT starting, 21M total exactly (210,000 premine inside it), genesis hashes unchanged. Verified on regtest: block 1 pays 210,012.375 KAT, blocks 2+ pay 12.375 KAT. See `build/Q29-FIX-NOTES.md`.
 - **2026-11-30 — Step 3 done:** ord forked for KAT (10 files), RTBNXH•GENESIS seeded and readable, KILLAH•AUDIO•TOOLS etched (id 127:1), inscription created and byte-identical on read-back. See `build/STEP3-NOTES.md`. Q29 subsidy fix now running.
 - **2026-11-30 — Step 3 (ord fork) resumed** on DeWayn's go-ahead; genesis rune RTBNXH•GENESIS being seeded; first rehearsal transaction mined + sent on private regtest (100 KAT).

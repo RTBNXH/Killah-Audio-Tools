@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh the KAT Rare Sats index every 10 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+AccuracySec=30s
+Unit=kat-raresats-refresh.service
+
+[Install]
+WantedBy=timers.target

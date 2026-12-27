@@ -1,0 +1,20 @@
+[Unit]
+Description=KAT Rare Sats index API (testnet)
+After=network.target kat-gateway.service
+Wants=kat-gateway.service
+
+[Service]
+Type=simple
+User=kat
+WorkingDirectory=/opt/kat-raresats
+Environment=KAT_RARE_SATS_PORT=19931
+Environment=KAT_RARE_SATS_INDEX=/opt/kat-raresats/data/index.json
+ExecStart=/usr/bin/node /opt/kat-raresats/src/api.mjs
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/opt/kat-raresats/data
+
+[Install]
+WantedBy=multi-user.target

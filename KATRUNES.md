@@ -127,3 +127,16 @@ This design/records repository uses the display terms above in new and
 updated documents. Historical dated entries keep their original wording
 where they record what was decided at the time; the canonical-correction
 entries govern where history and current terms differ.
+
+## 8. Paper trail / milestone ledger entry
+
+- **2026-12-29 — Ivan go-ahead (repeated):** process the cloned repos and
+  land this terminology/specification as documentation PRs. No new repo.
+- Fee-rate display is **Katoshi/vB** — spelling **K-A-T-O-S-H-I** — never
+  "KAT/vB". KAT amounts: Katoshi. Bitcoin amounts/fees keep **sat / sat/vB**.
+- Branch: `katrunes-display-2026-12-29` in each of Killah-Audio-Tools
+  (design), Killah-Audio-Tools-Whitepaper, and KAT-Ord. The PR creation and
+  merge timestamps on GitHub are the timestamped receipt for this entry;
+  this section is the in-repo milestone ledger record.
+- Receipt documents: this file (`KATRUNES.md`) plus `KATOSHI.md` where
+  present in the repository family.

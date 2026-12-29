@@ -1,10 +1,13 @@
-# RTBNXH Chain — working home
+# Killah Audio Tools (KAT) — design and records home
 
 Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.I.M. style" version, built so he can compare it against his own fork.
 
-**Status:** Phase 2 in progress — Steps 1–5 done, Step 6 (anchor node) needs his machines + a seed domain. Private regtest only; nothing launched, no outward sends.
+> **Status — 2026-12-29:** KAT testnet is live; check current height/peers at https://gateway.8ie8ieengine.xyz/api/status and explore at https://8ie8ieengine.xyz. Testnet KAT has no value. KAT mainnet is NOT live and remains NO-GO until independent review. CPU-only RandomX; AuxPoW inert; 12.375 KAT/block; 150-second target. Build functional technology that lasts.
 
 ## Latest — newest first
+
+- **2026-12-29 — Canonical correction:** older SHA-256d/AuxPoW/merged-mining and 12.5 KAT entries below are superseded history. Current KAT is CPU-only RandomX, AuxPoW inert, 12.375 KAT/block, testnet live, mainnet NO-GO until independent review. Runnable node source is not published here before Block 1.
+
 
 - **2026-12-01 — AuxPoW workspace inspection:** AuxPoW proven integrated in the workspace (wiring cited file:line); tests re-run — unit 8/8, functional F1–F9 pass; README 12.5 is superseded history, code says 12.375; premine beneficiary still open, needs DeWayn's decision. See `build/AUXPOW-WORKSPACE-INSPECTION-2026-12-01.md`.
 - **2026-12-01 — AuxPoW merged mining implemented + audited; KAT consensus tests 13/13; checkpoints proven on regtest (2 anchors); rewards state published + 2,115-sat gap reconciled; SLIP-0044 PR #2112 filed for coin type 3001.**

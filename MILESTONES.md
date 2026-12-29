@@ -19,3 +19,6 @@ review.
   land as documentation PRs on branch `katrunes-display-2026-12-29` in
   Killah-Audio-Tools, Killah-Audio-Tools-Whitepaper, and KAT-Ord.
 - Receipt docs: [`KATRUNES.md`](KATRUNES.md), [`KATOSHI.md`](KATOSHI.md).
+- **2026-12-29 — Rare KATs naming locked:** "Rare Satoshis" displays as
+  **Rare KATs**, unit Katoshi, fees Katoshi/vB; `rare-sats` API
+  routes/aliases and JSON fields kept for compatibility.

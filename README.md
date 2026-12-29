@@ -6,6 +6,8 @@ Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.
 
 ## Latest — newest first
 
+- **2026-12-29 — KATRUNES terminology + asset-selector spec:** KAT fungible assets display as **KATRUNES** (singular **KatRune**, "Forge a KatRune", KatRune Markets), inscriptions as **Katordinals**, smallest unit as **Katoshi** (1 KAT = 100,000,000 Katoshi) — display only, no consensus/protocol/API change. Asset selector covers KAT / KatRunes / Katordinals / KATLAS / characters / domains (.kat/.kom/.rom/.8ie) with protected-UTXO, PSBT-safety, and TV watch-only rules. `/runes` stays canonical; `/katrunes` alias is pending gateway deploy (404 on audit 2026-12-29), not live. See [`KATRUNES.md`](KATRUNES.md).
+
 - **2026-12-29 — Canonical correction:** older SHA-256d/AuxPoW/merged-mining and 12.5 KAT entries below are superseded history. Current KAT is CPU-only RandomX, AuxPoW inert, 12.375 KAT/block, testnet live, mainnet NO-GO until independent review. Runnable node source is not published here before Block 1.
 
 

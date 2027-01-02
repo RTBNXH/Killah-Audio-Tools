@@ -29,6 +29,13 @@ Phase 1 (research + design + scaffold) for DeWayn's own Bitcoin fork — the "A.
 - **2026-11-30 — All 28 design questions answered:** chain named Killah•Audio•Tools (KAT), 21M supply, 12.5 KAT/block, halving every 840,000 blocks, premine 210,000 KAT slow drip, merged mining from day one. See `decisions.md`.
 - **2026-11-28 — Phase 1 complete:** design + scaffold.
 
+## Desktop App — Reference Build
+
+- **Current reference: KAT-TESTNET-APP-v53 (2027-01-01).** Reference build — DeWayn-verified on his desktop 2027-01-01.
+- What v53 adds over v52: seed-phrase (12/24 words) and WIF private-key import that restores the same wallet as the KATORDINALS extension (derivation core byte-identical to the extension's, cross-checked against the extension's own test vectors), create-new-wallet from a seed phrase, a wallet password (node-level encryption) with an unlock prompt before sends and listings, and chain snapshot export/import so a fresh node starts near the tip instead of block 0.
+- Package: `KAT-TESTNET-APP-v53.zip` (41,279,828 B) — SHA-256 `4f42dda5d873d0ba0715d80479d699d2b6bbade5f9712c8e6ce1613d05fef132`. Testnet only — testnet KAT has no value, and nothing here touches mainnet.
+- Previous reference: v41 (locked 2026-12-23, "Perfect. It works.") — superseded by v53 as the reference build; v41 remains the historical lock.
+
 ## Files
 
 - **`DESIGN.md`** — the full design: architecture, consensus options with trade-offs, Ordinals/Runes integration, anchoring (how it stays part of Bitcoin), wallet-as-light-node, node rewards, set-and-forget ops, toddler-simple UX, security model, and §13 — the 28 decisions that are DeWayn's before any code gets compiled.
